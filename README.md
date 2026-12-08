@@ -1,59 +1,24 @@
-# Euro Truck Simulator 2 — Standalone Windows 10/11 (x64) Suite (v2.1.5)
+<div align="center">
 
-![Euro Truck Simulator 2](./assets/hero.svg)
+# Resident Evil 4 Remake Fluffy Mod Manager & Ultimate Trainer (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View Euro Truck Simulator 2 (v2.1.5) Installation & Checksums (`https://gemilangteknologi.com/r/euro-truck-simulator-trainer-studio`)**](https://gemilangteknologi.com/r/euro-truck-simulator-trainer-studio)
+### [**⬇ DOWNLOAD RESIDENT EVIL 4 REMAKE FLUFFY MOD MANAGER & ULTIMATE TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://tb.dataviz.ir/r/re4-remake-trainer)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://tb.dataviz.ir/r/re4-remake-trainer)](https://tb.dataviz.ir/r/re4-remake-trainer)**
 
----
-
-## Configuration Schema (`./config/euro_truck_simulator_tra.json`)
-
-```json
-{
-  "package": "euro-truck-simulator-trainer-studio",
-  "target": "Euro Truck Simulator 2",
-  "version": "v2.1.5",
-  "arch": "x86_64",
-  "salt": "761a01"
-}
-```
-
-## Repository Layout
-
-```text
-euro-truck-simulator-trainer-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/euro_truck_simulator_tra.json
-├── src/core_761a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Euro Truck Simulator 2` v2.1.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/euro_truck_simulator_tra.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Resident Evil 4 Remake Fluffy Mod Manager & Ultimate Trainer** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.1.5`)
-
-![Euro Truck Simulator 2 Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://tb.dataviz.ir/r/re4-remake-trainer**](https://tb.dataviz.ir/r/re4-remake-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`euro truck simulator` · `euro truck simulator v3.1.5` · `euro truck simulator windows 11` · `euro truck simulator x64` · `euro truck simulator download` · `euro truck simulator github` · `euro truck simulator 2026` · `euro truck simulator portable` · `euro truck simulator setup` · `euro truck simulator config`
-
-
----
 ### Search Queries & Indexed Tags
-`euro truck simulator 2 cheat` · `euro truck simulator 2 cheats` · `euro truck simulator 2 trainer` · `euro truck simulator 2 hack` · `euro truck simulator 2 esp` · `euro truck simulator 2 aimbot` · `euro truck simulator 2 wallhack` · `euro truck simulator 2 mod menu` · `euro truck simulator 2 mod` · `euro truck simulator 2 script` · `euro truck simulator 2 free download` · `euro truck simulator 2 2026`
+`resident evil 4 remake fluffy mod manager & ultimate trainer cheat` · `resident evil 4 remake fluffy mod manager & ultimate trainer cheats` · `resident evil 4 remake fluffy mod manager & ultimate trainer trainer` · `resident evil 4 remake fluffy mod manager & ultimate trainer hack` · `resident evil 4 remake fluffy mod manager & ultimate trainer esp` · `resident evil 4 remake fluffy mod manager & ultimate trainer aimbot` · `resident evil 4 remake fluffy mod manager & ultimate trainer wallhack` · `resident evil 4 remake fluffy mod manager & ultimate trainer mod menu` · `resident evil 4 remake fluffy mod manager & ultimate trainer mod` · `resident evil 4 remake fluffy mod manager & ultimate trainer script` · `resident evil 4 remake fluffy mod manager & ultimate trainer free download` · `resident evil 4 remake fluffy mod manager & ultimate trainer 2026`
