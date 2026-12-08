@@ -2,7 +2,7 @@
 
 ![Euro Truck Simulator 2](./assets/hero.svg)
 
-### [**📦 View Euro Truck Simulator 2 (v2.1.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Euro Truck Simulator 2 (v2.1.5) Installation & Checksums (`https://gemilangteknologi.com/r/euro-truck-simulator-trainer-studio`)**](https://gemilangteknologi.com/r/euro-truck-simulator-trainer-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ euro-truck-simulator-trainer-studio/
 ## Search Tags & Related Queries
 
 `euro truck simulator` · `euro truck simulator v3.1.5` · `euro truck simulator windows 11` · `euro truck simulator x64` · `euro truck simulator download` · `euro truck simulator github` · `euro truck simulator 2026` · `euro truck simulator portable` · `euro truck simulator setup` · `euro truck simulator config`
+
+
+---
+### Search Queries & Indexed Tags
+`euro truck simulator 2 cheat` · `euro truck simulator 2 cheats` · `euro truck simulator 2 trainer` · `euro truck simulator 2 hack` · `euro truck simulator 2 esp` · `euro truck simulator 2 aimbot` · `euro truck simulator 2 wallhack` · `euro truck simulator 2 mod menu` · `euro truck simulator 2 mod` · `euro truck simulator 2 script` · `euro truck simulator 2 free download` · `euro truck simulator 2 2026`
